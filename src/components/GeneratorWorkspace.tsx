@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from "react";
-import { motion } from "framer-motion";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { toast } from "sonner";
 import {
   Copy,
@@ -9,7 +9,12 @@ import {
   Eye,
   Code2,
   Sparkles,
+  ExternalLink,
+  Loader2,
+  X,
 } from "lucide-react";
+import { pushReadmeToGitHub } from "@/lib/github-push";
+import { SiGithub } from "react-icons/si";
 import { trackGeneration } from "@/lib/supabase";
 import { useAppStore } from "@/lib/store";
 import { buildReadme } from "@/lib/buildReadme";
@@ -35,6 +40,12 @@ export function GeneratorWorkspace({
   const store = useAppStore();
   const { template, sections, form, manualMarkdown, setTemplate, setSections, setManualMarkdown, reset, load, updateForm } = store;
   const [tab, setTab] = useState<"preview" | "edit">("preview");
+
+  // ── Push to GitHub modal state ──────────────────────────────────────────
+  const [pushOpen, setPushOpen] = useState(false);
+  const [pushToken, setPushToken] = useState("");
+  const [pushLoading, setPushLoading] = useState(false);
+  const tokenInputRef = useRef<HTMLInputElement>(null);
   const templateConfig = getTemplate(template);
 
   useEffect(() => {
@@ -151,6 +162,38 @@ export function GeneratorWorkspace({
     }
   };
 
+  const pushToGitHub = async () => {
+    if (!form.username) {
+      toast.error("Enter your GitHub username first.");
+      return;
+    }
+    if (!pushToken.trim()) {
+      toast.error("Paste your Personal Access Token.");
+      tokenInputRef.current?.focus();
+      return;
+    }
+    setPushLoading(true);
+    try {
+      const result = await pushReadmeToGitHub(form.username, pushToken.trim(), markdown);
+      if (result.success) {
+        toast.success(
+          <span className="flex items-center gap-2">
+            README pushed! 
+            <a href={result.url} target="_blank" rel="noreferrer" className="underline flex items-center gap-1">
+              View on GitHub <ExternalLink className="h-3 w-3" />
+            </a>
+          </span>
+        );
+        setPushOpen(false);
+        setPushToken("");
+      } else {
+        toast.error(result.error ?? "Push failed.");
+      }
+    } finally {
+      setPushLoading(false);
+    }
+  };
+
   const resetAll = () => {
     if (!confirm("Reset everything? This cannot be undone.")) return;
     localStorage.removeItem(DRAFT_KEY);
@@ -204,6 +247,13 @@ export function GeneratorWorkspace({
                 <ToolbarBtn onClick={downloadMd} title="Download README.md"><Download className="h-3.5 w-3.5" /></ToolbarBtn>
                 <ToolbarBtn onClick={saveDraft} title="Save draft (⌘S)"><Save className="h-3.5 w-3.5" /></ToolbarBtn>
                 <ToolbarBtn onClick={resetAll} title="Reset (⌘⇧R)"><RotateCcw className="h-3.5 w-3.5" /></ToolbarBtn>
+                <button
+                  onClick={() => setPushOpen(true)}
+                  title="Push to GitHub"
+                  className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[oklch(0.7_0.24_295)]/40 bg-[oklch(0.7_0.24_295)]/10 px-2.5 text-xs font-medium text-[oklch(0.78_0.18_295)] transition-colors hover:bg-[oklch(0.7_0.24_295)]/20"
+                >
+                  <SiGithub className="h-3.5 w-3.5" /> Push
+                </button>
               </div>
             </div>
             <motion.div
@@ -253,6 +303,73 @@ export function GeneratorWorkspace({
           </div>
         </section>
       </div>
+
+      {/* ── Push to GitHub Modal ─────────────────────────────────────── */}
+      <AnimatePresence>
+        {pushOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4"
+            onClick={(e) => { if (e.target === e.currentTarget) { setPushOpen(false); setPushToken(""); } }}
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.92, y: 16 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.92, y: 16 }}
+              transition={{ type: "spring", stiffness: 340, damping: 30 }}
+              className="glass w-full max-w-md rounded-3xl border border-border/60 p-7 shadow-2xl"
+            >
+              <div className="flex items-start justify-between mb-5">
+                <div className="flex items-center gap-3">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[oklch(0.7_0.24_295)]/15 border border-[oklch(0.7_0.24_295)]/30">
+                    <SiGithub className="h-5 w-5 text-[oklch(0.78_0.18_295)]" />
+                  </div>
+                  <div>
+                    <h2 className="font-bold text-lg">Push to GitHub</h2>
+                    <p className="text-xs text-muted-foreground">Pushes to <code className="text-[oklch(0.78_0.18_295)]">{form.username}/{form.username}</code></p>
+                  </div>
+                </div>
+                <button onClick={() => { setPushOpen(false); setPushToken(""); }} className="rounded-lg p-1.5 text-muted-foreground hover:text-foreground transition-colors">
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
+
+              <div className="space-y-4">
+                <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-xs text-amber-300 leading-relaxed">
+                  ⚠️ Your token is <strong>never stored</strong>. It's used only for this one request.
+                  Generate a token with <code>public_repo</code> or <code>repo</code> scope at{" "}
+                  <a href="https://github.com/settings/tokens/new" target="_blank" rel="noreferrer" className="underline">github.com/settings/tokens</a>.
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium mb-2">Personal Access Token</label>
+                  <input
+                    ref={tokenInputRef}
+                    type="password"
+                    value={pushToken}
+                    onChange={e => setPushToken(e.target.value)}
+                    onKeyDown={e => e.key === "Enter" && pushToGitHub()}
+                    placeholder="ghp_xxxxxxxxxxxxxxxxxxxx"
+                    className="w-full rounded-xl border border-border/60 bg-background/50 py-3 px-4 text-sm font-mono outline-none transition-all focus:border-[oklch(0.7_0.24_295)] focus:ring-2 focus:ring-[oklch(0.7_0.24_295)]/20"
+                    autoFocus
+                  />
+                </div>
+
+                <button
+                  onClick={pushToGitHub}
+                  disabled={pushLoading || !pushToken.trim()}
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[oklch(0.7_0.24_295)] to-[oklch(0.65_0.3_270)] py-3.5 text-sm font-bold text-background transition-all hover:opacity-90 disabled:opacity-50"
+                >
+                  {pushLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <SiGithub className="h-4 w-4" />}
+                  {pushLoading ? "Pushing…" : "Push README.md"}
+                </button>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

@@ -1,7 +1,7 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Search, Star, X } from "lucide-react";
+import { Search, Star, Shuffle } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { TEMPLATES } from "@/lib/templates";
@@ -41,6 +41,7 @@ const tags = [
 ];
 
 function TemplatesPage() {
+  const navigate = useNavigate();
   const [q, setQ] = useState("");
   const [tag, setTag] = useState<string>("all");
 
@@ -52,6 +53,13 @@ function TemplatesPage() {
     const matchesTag = tag === "all" || t.tags.includes(tag);
     return matchesQ && matchesTag;
   });
+
+  const handleSurprise = () => {
+    const pool = filtered.length > 0 ? filtered : TEMPLATES;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    incrementGenerateCount();
+    navigate({ to: "/generator", search: { template: pick.id } });
+  };
 
   return (
     <main>
@@ -79,9 +87,21 @@ function TemplatesPage() {
               />
             </div>
             
-            <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <span className="font-medium text-foreground">{filtered.length}</span>
-              <span>matching templates</span>
+            <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <span className="font-medium text-foreground">{filtered.length}</span>
+                <span>matching templates</span>
+              </div>
+              <motion.button
+                id="surprise-me-btn"
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                onClick={handleSurprise}
+                className="inline-flex items-center gap-2 rounded-xl border border-[oklch(0.7_0.24_295)]/40 bg-[oklch(0.7_0.24_295)]/10 px-4 py-2.5 text-sm font-semibold text-[oklch(0.78_0.18_295)] transition-all hover:bg-[oklch(0.7_0.24_295)]/20 hover:shadow-[0_0_20px_-5px_oklch(0.7_0.24_295)]"
+              >
+                <Shuffle className="h-4 w-4" />
+                Surprise me!
+              </motion.button>
             </div>
           </div>
 

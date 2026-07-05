@@ -109,4 +109,3 @@ fun_fact: YOUR_FUN_FACT
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:1B4332,100:52B788&height=120&section=footer" width="100%"/>
 </div>
 <!-- /SECTION:footer -->
-

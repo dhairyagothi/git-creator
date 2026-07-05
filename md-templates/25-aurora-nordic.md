@@ -106,4 +106,3 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:2E3440,50:88C0D0,100:EBCB8B&height=120&section=footer" width="100%"/>
 </div>
 <!-- /SECTION:footer -->
-

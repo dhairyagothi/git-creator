@@ -107,6 +107,17 @@ const CATEGORY_ACCENTS: Record<string, string> = {
   mono: "from-slate-700 via-slate-800 to-slate-900",
   purple: "from-purple-600 via-violet-600 to-indigo-600",
   teal: "from-teal-500 via-cyan-500 to-emerald-500",
+  // Templates 31-40
+  glassmorphism: "from-white/30 via-white/10 to-white/5",
+  lofi: "from-amber-800 via-yellow-700 to-orange-600",
+  gamedev: "from-lime-500 via-green-500 to-emerald-600",
+  devops: "from-sky-500 via-blue-600 to-indigo-700",
+  "ai-llm": "from-violet-600 via-purple-600 to-fuchsia-600",
+  designer: "from-rose-400 via-pink-500 to-fuchsia-500",
+  security: "from-red-700 via-red-600 to-orange-700",
+  synthwave: "from-pink-600 via-fuchsia-500 to-cyan-500",
+  mobile: "from-blue-400 via-sky-500 to-cyan-400",
+  freelancer: "from-amber-400 via-yellow-500 to-orange-500",
 };
 
 const CATEGORY_ORDER = Object.keys(CATEGORY_ACCENTS);

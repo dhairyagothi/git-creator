@@ -1625,12 +1625,943 @@ templates["30-teal-emerald.md"] = "\n\n".join([
 ])
 
 
+
+# ══════════════════════════════════════════════════════════════════════════
+# GLASSMORPHISM THEME (Template 31)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["31-glassmorphism.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&customColorList=12,20,24&height=180&section=header&text=YOUR_NAME&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=45&desc=YOUR_ROLE+✦+YOUR_TAGLINE&descAlignY=72&descSize=16" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&pause=1500&color=FFFFFF&center=true&vCenter=true&width=700&lines=YOUR_TAGLINE;YOUR_ROLE+✨;Building+YOUR_PROJECT+🚀" alt="Typing"/>
+</div>
+"""),
+    wrap("about", """
+## 💎 About Me
+
+<div align="center">
+
+| 🧑 Name | 💼 Role | 🏢 Company | 📍 Location |
+|:---|:---|:---|:---|
+| YOUR_NAME | YOUR_ROLE | YOUR_COMPANY | YOUR_CITY, YOUR_COUNTRY |
+
+| 🔭 Building | 🌱 Learning | 🎯 Goal | 📧 Email |
+|:---|:---|:---|:---|
+| YOUR_PROJECT | YOUR_LEARNING | YOUR_GOAL | YOUR_EMAIL |
+
+</div>
+"""),
+    wrap("techStack", """
+## 🪟 Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=9"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=9"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Stats
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true&title_color=a5f3fc&icon_color=a5f3fc&text_color=e2e8f0&bg_color=0f172a" height="165"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=a5f3fc&text_color=e2e8f0&bg_color=0f172a" height="165"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", f"""
+## 🌐 Projects
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=github_dark&hide_border=true&title_color=a5f3fc&bg_color=0f172a"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=github_dark&hide_border=true&title_color=a5f3fc&bg_color=0f172a"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 🔗 Connect
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-a5f3fc?style=for-the-badge&logo=twitter&logoColor=0f172a"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-38bdf8?style=for-the-badge&logo=linkedin&logoColor=0f172a"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-e2e8f0?style=for-the-badge&logo=google-chrome&logoColor=0f172a"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-a5f3fc?style=for-the-badge&logo=gmail&logoColor=0f172a"/></a>
+</p>
+"""),
+    wrap("badges", """
+## 🏅 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&customColorList=12,20,24&height=80&section=footer" width="100%"/>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# LO-FI CHILL THEME (Template 32)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["32-lofi-chill.md"] = "\n\n".join([
+    wrap("header", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=0,1,2&height=180&section=header&text=hi+I'm+YOUR_NAME+☕&fontSize=40&fontColor=fef3c7&animation=fadeIn&fontAlignY=45&desc=YOUR_ROLE+•+YOUR_TAGLINE&descAlignY=70&descSize=16&descFontColor=fde68a" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=DM+Sans&size=18&pause=2000&color=D97706&center=true&vCenter=true&width=600&lines=keep+it+chill+☕;YOUR_ROLE;YOUR_TAGLINE;coding+with+lo-fi+beats+🎵" alt="Lofi Typing"/>
+</div>
+"""),
+    wrap("about", """
+## ☕ About Me
+
+```
+┌──────────────────────────────────────┐
+│  name      → YOUR_NAME              │
+│  role      → YOUR_ROLE              │
+│  company   → YOUR_COMPANY           │
+│  location  → YOUR_CITY, YOUR_COUNTRY│
+│  building  → YOUR_PROJECT           │
+│  learning  → YOUR_LEARNING          │
+│  email     → YOUR_EMAIL             │
+│  fun fact  → YOUR_FUN_FACT          │
+│  vibe      → lo-fi & chill ☕       │
+└──────────────────────────────────────┘
+```
+"""),
+    wrap("techStack", """
+## 🎵 My Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Stats (with a side of coffee)
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=D97706&icon_color=FBBF24&text_color=fef3c7&bg_color=1c1917" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=D97706&text_color=fef3c7&bg_color=1c1917" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🎶 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight-duo&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 🌿 Projects
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true&title_color=D97706&bg_color=1c1917"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true&title_color=D97706&bg_color=1c1917"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 🌸 Find Me
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-D97706?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-FBBF24?style=for-the-badge&logo=linkedin&logoColor=1c1917"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Website-D97706?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-FBBF24?style=for-the-badge&logo=gmail&logoColor=1c1917"/></a>
+</p>
+"""),
+    wrap("quote", """
+## 💭 Thought of the day
+
+> YOUR_QUOTE
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=0,1,2&height=80&section=footer" width="100%"/>
+<sub>☕ brewed with code & lo-fi beats — YOUR_NAME</sub>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# GAME DEV / PIXEL THEME (Template 33)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["33-gamedev-pixel.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f0f,100:22c55e&height=4" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&pause=800&color=22C55E&center=true&vCenter=true&width=700&lines=PLAYER+ONE;YOUR_NAME;CLASS%3A+YOUR_ROLE;HP%3A+9999+%E2%9D%A4;QUEST%3A+YOUR_PROJECT" alt="Pixel Typing"/>
+
+<img src="{GIFS['robot']}" width="200"/>
+</div>
+"""),
+    wrap("about", """
+## 🕹️ PLAYER STATS
+
+```
+╔═══════════════════════════════════════════╗
+║  👾 NAME    : YOUR_NAME                  ║
+║  ⚔️  CLASS   : YOUR_ROLE                  ║
+║  🏰 GUILD   : YOUR_COMPANY               ║
+║  🗺️  REGION  : YOUR_CITY, YOUR_COUNTRY    ║
+║  📜 QUEST   : YOUR_PROJECT               ║
+║  📚 SKILL+  : YOUR_LEARNING              ║
+║  🎯 GOAL    : YOUR_GOAL                  ║
+║  📧 SIGNAL  : YOUR_EMAIL                 ║
+║  ⚡ FUN FACT: YOUR_FUN_FACT              ║
+╚═══════════════════════════════════════════╝
+```
+"""),
+    wrap("techStack", """
+## ⚔️ INVENTORY
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 BATTLE STATS
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0f0f0f&title_color=22c55e&icon_color=22c55e&text_color=86efac" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0f0f0f&title_color=22c55e&text_color=86efac" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 COMBO STREAK
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0f0f0f&ring=22c55e&fire=22c55e&currStreakLabel=22c55e" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 🏆 COMPLETED QUESTS
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=chartreuse-dark&hide_border=true&bg_color=0f0f0f&title_color=22c55e"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=chartreuse-dark&hide_border=true&bg_color=0f0f0f&title_color=22c55e"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 📡 MULTIPLAYER
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-22c55e?style=for-the-badge&logo=twitter&logoColor=0f0f0f"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-22c55e?style=for-the-badge&logo=linkedin&logoColor=0f0f0f"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Website-22c55e?style=for-the-badge&logo=google-chrome&logoColor=0f0f0f"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-22c55e?style=for-the-badge&logo=gmail&logoColor=0f0f0f"/></a>
+</p>
+"""),
+    wrap("trophies", """
+## 🏅 ACHIEVEMENTS
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22c55e,100:0f0f0f&height=4" width="100%"/>
+<sub>[ INSERT COIN TO CONTINUE | YOUR_NAME.exe ]</sub>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# DEVOPS / SRE THEME (Template 34)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["34-devops-sre.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0ea5e9,100:6366f1&height=200&section=header&text=YOUR_NAME&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=YOUR_ROLE+🔧&descAlignY=62" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=SRE+%7C+Platform+Engineer+%7C+DevOps;YOUR_ROLE;Shipping+YOUR_PROJECT+🚀;Uptime%3A+99.99%25+✅" alt="DevOps Typing"/>
+
+<img src="{GIFS['circuit']}" width="400"/>
+</div>
+"""),
+    wrap("about", """
+## 🔧 System Info
+
+```yaml
+# operator.yaml
+name: YOUR_NAME
+role: YOUR_ROLE
+organization: YOUR_COMPANY
+location: YOUR_CITY, YOUR_COUNTRY
+current_project: YOUR_PROJECT
+currently_learning: YOUR_LEARNING
+goal: YOUR_GOAL
+contact: YOUR_EMAIL
+fun_fact: YOUR_FUN_FACT
+slo: 99.9%
+on_call: true
+```
+"""),
+    wrap("techStack", """
+## ⚙️ Toolchain
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📈 Metrics
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&count_private=true" height="165"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=38bdf8&text_color=e2e8f0" height="165"/>
+</p>
+"""),
+    wrap("streak", """
+## 🟢 Uptime Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 🚀 Deployments
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=github_dark&hide_border=true&title_color=38bdf8"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=github_dark&hide_border=true&title_color=38bdf8"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 📡 Connect
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-38bdf8?style=for-the-badge&logo=twitter&logoColor=0f172a"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Website-38bdf8?style=for-the-badge&logo=google-chrome&logoColor=0f172a"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-6366f1?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+"""),
+    wrap("trophies", """
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0ea5e9,100:6366f1&height=120&section=footer" width="100%"/>
+<sub>[ STATUS: OPERATIONAL | SLO: 99.9% | YOUR_NAME ]</sub>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# AI / LLM RESEARCHER THEME (Template 35)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["35-ai-llm-researcher.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=17,20,22&height=220&section=header&text=YOUR_NAME&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=AI+%7C+ML+%7C+LLM+Researcher+🧠&descAlignY=62" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Training+models+%F0%9F%A7%A0;YOUR_ROLE;Researching+YOUR_PROJECT;Building+the+future+of+AI+%F0%9F%A4%96" alt="AI Typing"/>
+
+<img src="{GIFS['robot']}" width="200"/>
+</div>
+"""),
+    wrap("about", """
+## 🧠 Model Card
+
+```json
+{
+  "name": "YOUR_NAME",
+  "architecture": "YOUR_ROLE",
+  "organization": "YOUR_COMPANY",
+  "location": "YOUR_CITY, YOUR_COUNTRY",
+  "current_project": "YOUR_PROJECT",
+  "training_data": "YOUR_LEARNING",
+  "objective": "YOUR_GOAL",
+  "contact": "YOUR_EMAIL",
+  "parameters": "YOUR_FUN_FACT"
+}
+```
+"""),
+    wrap("techStack", """
+## 🔬 Research Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Training Metrics
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&title_color=C084FC&icon_color=C084FC&text_color=e2e8f0" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=midnight-purple&hide_border=true&title_color=C084FC&text_color=e2e8f0" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 Research Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=midnight-purple&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 🧪 Experiments
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=midnight-purple&hide_border=true&title_color=C084FC"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=midnight-purple&hide_border=true&title_color=C084FC"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 🌐 Connect
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-C084FC?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-9333EA?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-C084FC?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="https://huggingface.co/YOUR_HF_USERNAME"><img src="https://img.shields.io/badge/HuggingFace-9333EA?style=for-the-badge&logo=huggingface&logoColor=white"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+"""),
+    wrap("trophies", """
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=dracula&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=17,20,22&height=120&section=footer" width="100%"/>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# DESIGNER + DEV THEME (Template 36)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["36-designer-dev.md"] = "\n\n".join([
+    wrap("header", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:ec4899,50:f43f5e,100:fb923c&height=200&section=header&text=YOUR_NAME&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Designer+%26+Developer+🎨&descAlignY=62" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&size=20&pause=1500&color=F43F5E&center=true&vCenter=true&width=700&lines=Design+%2B+Code+%3D+✨;YOUR_ROLE;YOUR_TAGLINE;Crafting+YOUR_PROJECT" alt="Designer Typing"/>
+</div>
+"""),
+    wrap("about", """
+## 🎨 About Me
+
+- 🖌️ Designing **YOUR_PROJECT**
+- 💻 Coding with love at **YOUR_COMPANY**
+- 🎯 Role: **YOUR_ROLE**
+- 📍 **YOUR_CITY, YOUR_COUNTRY**
+- 🌱 Learning **YOUR_LEARNING**
+- 🎯 Goal: **YOUR_GOAL**
+- 📧 **YOUR_EMAIL**
+- ⚡ Fun fact: **YOUR_FUN_FACT**
+"""),
+    wrap("techStack", """
+## 🛠️ Design + Dev Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Stats
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=rose_pine&hide_border=true&title_color=F43F5E&icon_color=F43F5E" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=rose_pine&hide_border=true&title_color=F43F5E" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=rose_pine&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 🌈 Portfolio Pieces
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=rose_pine&hide_border=true&title_color=F43F5E"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=rose_pine&hide_border=true&title_color=F43F5E"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 💌 Find My Work
+
+<p align="center">
+  <a href="https://dribbble.com/YOUR_DRIBBBLE"><img src="https://img.shields.io/badge/Dribbble-F43F5E?style=for-the-badge&logo=dribbble&logoColor=white"/></a>
+  <a href="https://behance.net/YOUR_BEHANCE"><img src="https://img.shields.io/badge/Behance-EC4899?style=for-the-badge&logo=behance&logoColor=white"/></a>
+  <a href="https://figma.com/@YOUR_FIGMA"><img src="https://img.shields.io/badge/Figma-FB923C?style=for-the-badge&logo=figma&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-F43F5E?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-EC4899?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-FB923C?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+"""),
+    wrap("quote", """
+## ✨ Quote
+
+> YOUR_QUOTE
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:ec4899,50:f43f5e,100:fb923c&height=120&section=footer" width="100%"/>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# SECURITY RESEARCHER THEME (Template 37)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["37-security-researcher.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f0f,100:dc2626&height=4" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=28&pause=600&color=EF4444&center=true&vCenter=true&width=700&lines=%5B+SECURITY+RESEARCHER+%5D;YOUR_NAME;Speciality%3A+YOUR_ROLE;%24+whoami+--verbose;Access+Granted+🔓" alt="Security Typing"/>
+
+<img src="{GIFS['hack']}" width="400"/>
+</div>
+"""),
+    wrap("about", """
+## 🔐 OPSEC
+
+```bash
+$ cat /etc/profile
+
+  NAME       = YOUR_NAME
+  ROLE       = YOUR_ROLE
+  COMPANY    = YOUR_COMPANY
+  LOCATION   = YOUR_CITY, YOUR_COUNTRY
+  RESEARCH   = YOUR_PROJECT
+  LEARNING   = YOUR_LEARNING
+  EMAIL      = YOUR_EMAIL
+  FUN_FACT   = YOUR_FUN_FACT
+
+$ _
+```
+"""),
+    wrap("techStack", """
+## 🛡️ Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Recon Stats
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0f0f0f&title_color=EF4444&icon_color=EF4444&text_color=fca5a5" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0f0f0f&title_color=EF4444&text_color=fca5a5" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 0-Day Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0f0f0f&ring=EF4444&fire=EF4444&currStreakLabel=EF4444" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 📂 Disclosed
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=radical&hide_border=true&bg_color=0f0f0f&title_color=EF4444"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=radical&hide_border=true&bg_color=0f0f0f&title_color=EF4444"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 📡 Channels
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-EF4444?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Blog-EF4444?style=for-the-badge&logo=hashnode&logoColor=white"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=protonmail&logoColor=white"/></a>
+</p>
+"""),
+    wrap("trophies", """
+## 🏅 CVEs & Bounties
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=radical&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:dc2626,100:0f0f0f&height=4" width="100%"/>
+<sub>[ ENCRYPTED | YOUR_NAME | PGP: YOUR_PGP_KEY ]</sub>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# NEON SYNTHWAVE THEME (Template 38)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["38-synthwave-neon.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:ff00ff,50:ff0099,100:00ffff&height=220&section=header&text=YOUR_NAME&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=YOUR_ROLE+⚡&descAlignY=62" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Audiowide&size=22&pause=900&color=FF00FF&center=true&vCenter=true&width=700&lines=▶+SYNTHWAVE+DEVELOPER;YOUR_ROLE;YOUR_TAGLINE;BUILDING+YOUR_PROJECT+⚡" alt="Synthwave Typing"/>
+
+<img src="{GIFS['neon']}" width="600"/>
+</div>
+"""),
+    wrap("about", """
+## 🌆 About
+
+```
+╔══════════════════════════════════════════════════╗
+║  ▶  NAME     : YOUR_NAME                        ║
+║  ▶  ALIAS    : YOUR_ROLE                        ║
+║  ▶  STUDIO   : YOUR_COMPANY                     ║
+║  ▶  CITY     : YOUR_CITY, YOUR_COUNTRY          ║
+║  ▶  PROJECT  : YOUR_PROJECT                     ║
+║  ▶  LEARNING : YOUR_LEARNING                    ║
+║  ▶  GOAL     : YOUR_GOAL                        ║
+║  ▶  UPLINK   : YOUR_EMAIL                       ║
+╚══════════════════════════════════════════════════╝
+```
+"""),
+    wrap("techStack", """
+## ⚡ Tech Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Stats
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=synthwave&hide_border=true&title_color=FF00FF&icon_color=00FFFF&text_color=ff9de2" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=synthwave&hide_border=true&title_color=FF00FF&text_color=ff9de2" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=synthwave&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 🌃 Projects
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=synthwave&hide_border=true&title_color=FF00FF"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=synthwave&hide_border=true&title_color=FF00FF"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 📻 Connect
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-FF00FF?style=for-the-badge&logo=twitter&logoColor=black"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-00FFFF?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-FF00FF?style=for-the-badge&logo=google-chrome&logoColor=black"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-00FFFF?style=for-the-badge&logo=gmail&logoColor=black"/></a>
+</p>
+"""),
+    wrap("trophies", """
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=dracula&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:ff00ff,50:ff0099,100:00ffff&height=120&section=footer" width="100%"/>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# MOBILE DEV (iOS/Android) THEME (Template 39)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["39-mobile-dev.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0284c7,100:0ea5e9&height=200&section=header&text=YOUR_NAME&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Mobile+Developer+📱&descAlignY=62" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1500&color=38BDF8&center=true&vCenter=true&width=700&lines=iOS+%26+Android+Developer+📱;React+Native+%7C+Flutter+%7C+Swift+%7C+Kotlin;YOUR_ROLE;Shipping+YOUR_PROJECT+🚀" alt="Mobile Typing"/>
+
+<img src="{GIFS['laptop']}" width="300"/>
+</div>
+"""),
+    wrap("about", """
+## 📱 About Me
+
+```swift
+// about.swift
+struct Developer {
+    let name     = "YOUR_NAME"
+    let role     = "YOUR_ROLE"
+    let company  = "YOUR_COMPANY"
+    let location = "YOUR_CITY, YOUR_COUNTRY"
+    let project  = "YOUR_PROJECT"
+    let learning = "YOUR_LEARNING"
+    let goal     = "YOUR_GOAL"
+    let email    = "YOUR_EMAIL"
+    let funFact  = "YOUR_FUN_FACT"
+}
+```
+"""),
+    wrap("techStack", """
+## ⚙️ Mobile Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Stats
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=38bdf8&text_color=e2e8f0" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 📲 Published Apps
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=github_dark&hide_border=true&title_color=38bdf8"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=github_dark&hide_border=true&title_color=38bdf8"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 🌐 Connect
+
+<p align="center">
+  <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-38bdf8?style=for-the-badge&logo=twitter&logoColor=0f172a"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0284c7?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="YOUR_APPSTORE_URL"><img src="https://img.shields.io/badge/App_Store-0ea5e9?style=for-the-badge&logo=apple&logoColor=white"/></a>
+  <a href="YOUR_PLAYSTORE_URL"><img src="https://img.shields.io/badge/Play_Store-38bdf8?style=for-the-badge&logo=google-play&logoColor=0f172a"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-0284c7?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-38bdf8?style=for-the-badge&logo=gmail&logoColor=0f172a"/></a>
+</p>
+"""),
+    wrap("trophies", """
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0284c7,100:0ea5e9&height=120&section=footer" width="100%"/>
+</div>
+"""),
+])
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# FREELANCER / AGENCY THEME (Template 40)
+# ══════════════════════════════════════════════════════════════════════════
+
+templates["40-freelancer-agency.md"] = "\n\n".join([
+    wrap("header", f"""
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:f59e0b,50:d97706,100:b45309&height=200&section=header&text=YOUR_NAME&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Freelance+Developer+%26+Consultant+💼&descAlignY=62" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1500&color=F59E0B&center=true&vCenter=true&width=700&lines=Available+for+Hire+✅;YOUR_ROLE;YOUR_TAGLINE;Delivered+YOUR_PROJECT+🚀" alt="Freelancer Typing"/>
+
+<img src="{GIFS['wave']}" width="300"/>
+</div>
+"""),
+    wrap("about", """
+## 💼 Business Card
+
+<table>
+<tr>
+<td>
+
+👤 **YOUR_NAME**  
+💼 **YOUR_ROLE**  
+🏢 **YOUR_COMPANY**  
+📍 **YOUR_CITY, YOUR_COUNTRY**  
+📧 **YOUR_EMAIL**  
+🌐 **YOUR_WEBSITE**  
+
+</td>
+<td>
+
+✅ **Status:** Available for projects  
+💡 **Specialty:** YOUR_FOCUS  
+🎯 **Looking for:** YOUR_GOAL  
+⚡ **Fun Fact:** YOUR_FUN_FACT  
+
+</td>
+</tr>
+</table>
+"""),
+    wrap("techStack", """
+## 🛠️ Services & Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=YOUR_TOOLS&perline=8"/>
+</p>
+"""),
+    wrap("githubStats", """
+## 📊 Work Stats
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=F59E0B&icon_color=F59E0B&text_color=fef3c7" height="160"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=F59E0B&text_color=fef3c7" height="160"/>
+</p>
+"""),
+    wrap("streak", """
+## 🔥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true" width="55%"/>
+</p>
+"""),
+    wrap("projects", """
+## 🌟 Featured Work
+
+<p align="center">
+  <a href="YOUR_PROJECT_1_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=github_dark&hide_border=true&title_color=F59E0B"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=github_dark&hide_border=true&title_color=F59E0B"/>
+  </a>
+</p>
+"""),
+    wrap("socials", """
+## 🤝 Hire Me
+
+<p align="center">
+  <a href="YOUR_UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-F59E0B?style=for-the-badge&logo=upwork&logoColor=white"/></a>
+  <a href="YOUR_FIVERR_URL"><img src="https://img.shields.io/badge/Fiverr-D97706?style=for-the-badge&logo=fiverr&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-F59E0B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-D97706?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-F59E0B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+"""),
+    wrap("quote", """
+## 💬 Client Quote
+
+> YOUR_TESTIMONIAL — *YOUR_CLIENT_NAME, YOUR_CLIENT_COMPANY*
+"""),
+    wrap("trophies", """
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=flat&no-frame=true&row=1&column=6"/>
+</p>
+"""),
+    wrap("footer", """
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:f59e0b,50:d97706,100:b45309&height=120&section=footer" width="100%"/>
+<sub>💼 Available for freelance | YOUR_NAME | YOUR_EMAIL</sub>
+</div>
+"""),
+])
+
+
 # ══════════════════════════════════════════════════════════════════════════
 # Write all files
 # ══════════════════════════════════════════════════════════════════════════
 
 # Delete old templates (01-16) to replace with fresh ones from v2 script
-# This script only writes 17-30 (new ones)
+# This script only writes 17-40 (new ones)
 count = 0
 for filename, content in templates.items():
     path = os.path.join(OUT, filename)

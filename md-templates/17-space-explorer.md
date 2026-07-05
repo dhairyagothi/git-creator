@@ -118,4 +118,3 @@
 <img src="https://capsule-render.vercel.app/api?type=galaxy&color=gradient&height=150&section=footer" width="100%"/>
 </div>
 <!-- /SECTION:footer -->
-
