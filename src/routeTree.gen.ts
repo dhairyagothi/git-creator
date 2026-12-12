@@ -9,31 +9,17 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as UserDetailsRouteImport } from './routes/user-details'
-import { Route as TemplatesRouteImport } from './routes/templates'
-import { Route as RepoReadmeRouteImport } from './routes/repo-readme'
-import { Route as ProfileReadmeRouteImport } from './routes/profile-readme'
-import { Route as GeneratorRouteImport } from './routes/generator'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as GeneratorRouteImport } from './routes/generator'
+import { Route as ProfileReadmeRouteImport } from './routes/profile-readme'
+import { Route as RepoReadmeRouteImport } from './routes/repo-readme'
+import { Route as TemplatesRouteImport } from './routes/templates'
+import { Route as UserDetailsRouteImport } from './routes/user-details'
+import { Route as Wrapped2026RouteImport } from './routes/wrapped2026'
 
-const UserDetailsRoute = UserDetailsRouteImport.update({
-  id: '/user-details',
-  path: '/user-details',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TemplatesRoute = TemplatesRouteImport.update({
-  id: '/templates',
-  path: '/templates',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RepoReadmeRoute = RepoReadmeRouteImport.update({
-  id: '/repo-readme',
-  path: '/repo-readme',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProfileReadmeRoute = ProfileReadmeRouteImport.update({
-  id: '/profile-readme',
-  path: '/profile-readme',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GeneratorRoute = GeneratorRouteImport.update({
@@ -41,9 +27,29 @@ const GeneratorRoute = GeneratorRouteImport.update({
   path: '/generator',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ProfileReadmeRoute = ProfileReadmeRouteImport.update({
+  id: '/profile-readme',
+  path: '/profile-readme',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RepoReadmeRoute = RepoReadmeRouteImport.update({
+  id: '/repo-readme',
+  path: '/repo-readme',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TemplatesRoute = TemplatesRouteImport.update({
+  id: '/templates',
+  path: '/templates',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UserDetailsRoute = UserDetailsRouteImport.update({
+  id: '/user-details',
+  path: '/user-details',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Wrapped2026Route = Wrapped2026RouteImport.update({
+  id: '/wrapped2026',
+  path: '/wrapped2026',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -54,6 +60,7 @@ export interface FileRoutesByFullPath {
   '/repo-readme': typeof RepoReadmeRoute
   '/templates': typeof TemplatesRoute
   '/user-details': typeof UserDetailsRoute
+  '/wrapped2026': typeof Wrapped2026Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -62,6 +69,7 @@ export interface FileRoutesByTo {
   '/repo-readme': typeof RepoReadmeRoute
   '/templates': typeof TemplatesRoute
   '/user-details': typeof UserDetailsRoute
+  '/wrapped2026': typeof Wrapped2026Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -71,6 +79,7 @@ export interface FileRoutesById {
   '/repo-readme': typeof RepoReadmeRoute
   '/templates': typeof TemplatesRoute
   '/user-details': typeof UserDetailsRoute
+  '/wrapped2026': typeof Wrapped2026Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -81,6 +90,7 @@ export interface FileRouteTypes {
     | '/repo-readme'
     | '/templates'
     | '/user-details'
+    | '/wrapped2026'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -89,6 +99,7 @@ export interface FileRouteTypes {
     | '/repo-readme'
     | '/templates'
     | '/user-details'
+    | '/wrapped2026'
   id:
     | '__root__'
     | '/'
@@ -97,6 +108,7 @@ export interface FileRouteTypes {
     | '/repo-readme'
     | '/templates'
     | '/user-details'
+    | '/wrapped2026'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -106,36 +118,16 @@ export interface RootRouteChildren {
   RepoReadmeRoute: typeof RepoReadmeRoute
   TemplatesRoute: typeof TemplatesRoute
   UserDetailsRoute: typeof UserDetailsRoute
+  Wrapped2026Route: typeof Wrapped2026Route
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/user-details': {
-      id: '/user-details'
-      path: '/user-details'
-      fullPath: '/user-details'
-      preLoaderRoute: typeof UserDetailsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/templates': {
-      id: '/templates'
-      path: '/templates'
-      fullPath: '/templates'
-      preLoaderRoute: typeof TemplatesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/repo-readme': {
-      id: '/repo-readme'
-      path: '/repo-readme'
-      fullPath: '/repo-readme'
-      preLoaderRoute: typeof RepoReadmeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/profile-readme': {
-      id: '/profile-readme'
-      path: '/profile-readme'
-      fullPath: '/profile-readme'
-      preLoaderRoute: typeof ProfileReadmeRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/generator': {
@@ -145,11 +137,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GeneratorRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/profile-readme': {
+      id: '/profile-readme'
+      path: '/profile-readme'
+      fullPath: '/profile-readme'
+      preLoaderRoute: typeof ProfileReadmeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/repo-readme': {
+      id: '/repo-readme'
+      path: '/repo-readme'
+      fullPath: '/repo-readme'
+      preLoaderRoute: typeof RepoReadmeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/templates': {
+      id: '/templates'
+      path: '/templates'
+      fullPath: '/templates'
+      preLoaderRoute: typeof TemplatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/user-details': {
+      id: '/user-details'
+      path: '/user-details'
+      fullPath: '/user-details'
+      preLoaderRoute: typeof UserDetailsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/wrapped2026': {
+      id: '/wrapped2026'
+      path: '/wrapped2026'
+      fullPath: '/wrapped2026'
+      preLoaderRoute: typeof Wrapped2026RouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -162,6 +182,7 @@ const rootRouteChildren: RootRouteChildren = {
   RepoReadmeRoute: RepoReadmeRoute,
   TemplatesRoute: TemplatesRoute,
   UserDetailsRoute: UserDetailsRoute,
+  Wrapped2026Route: Wrapped2026Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

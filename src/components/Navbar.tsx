@@ -34,6 +34,7 @@ export function Navbar() {
         <nav className="hidden items-center gap-7 md:flex">
           {link("/", "Home")}
           {link("/templates", "Templates")}
+          {link("/wrapped2026", "Wrapped ’26")}
           <a href="/#faq" className="relative text-sm font-medium text-muted-foreground transition-colors hover:text-foreground group py-1">
             FAQ
             <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-neon transition-all duration-300 group-hover:w-full"></span>
