@@ -59,6 +59,7 @@ export const Route = createRootRoute({
       { name: "twitter:description", content: "Create a stunning GitHub profile README in seconds for FREE. 100+ premium templates." },
       { name: "twitter:image", content: "https://github-readme.tech/og-image.png" },
       { name: "keywords", content: "github readme generator, github profile readme, free readme builder, stunning github profile, best readme templates" },
+      { name:"google-site-verification", content:"cng6fel4-QF4I4CSy5TM3oqeFT3u4LMq6G2lwJOAU7I"}
     ],
     links: [
       { rel: "stylesheet", href: appCss },
